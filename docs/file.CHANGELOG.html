@@ -70,7 +70,7 @@ and this project adheres to <a href="https://semver.org/spec/v2.0.0.html">Semant
 and <a href="https://tom.preston-werner.com/2022/05/23/major-version-numbers-are-not-sacred.html">yes</a>, platform and engine support are part of the <a href="https://github.com/semver/semver/issues/716#issuecomment-869336139">public API</a>.<br>
 Please file a bug if you notice a violation of semantic versioning.</p>
 
-<h2 id="unreleased"><a href="https://github.com/galtzo-floss/rspec-stubbed_env/compare/v1.0.19...HEAD">Unreleased</a></h2>
+<h2 id="unreleased"><a href="https://github.com/galtzo-floss/rspec-stubbed_env/compare/v1.0.20...HEAD">Unreleased</a></h2>
 
 <h3 id="added">Added</h3>
 
@@ -84,6 +84,65 @@ Please file a bug if you notice a violation of semantic versioning.</p>
 
 <h3 id="security">Security</h3>
 
+<h2 id="1020---2026-12-05">
+<a href="https://github.com/galtzo-floss/rspec-stubbed_env/compare/v1.0.19...v1.0.20">1.0.20</a> - 2026-12-05</h2>
+
+<ul>
+  <li>TAG: <a href="https://github.com/galtzo-floss/rspec-stubbed_env/releases/tag/v1.0.20">v1.0.20</a>
+</li>
+  <li>COVERAGE: 100.00% – 84/84 lines in 5 files</li>
+  <li>BRANCH COVERAGE: 100.00% – 31/31 branches in 5 files</li>
+  <li>75.00% documented</li>
+</ul>
+
+<h3 id="changed-1">Changed</h3>
+
+<ul>
+  <li>[kc] kettle-jem/template: updated 70 project files since the last release:
+    <ul>
+      <li>code and tests (3)</li>
+      <li>configuration (1)</li>
+      <li>dependencies (31)</li>
+      <li>documentation (3)</li>
+      <li>other (9)</li>
+      <li>workflows (23)</li>
+    </ul>
+  </li>
+  <li>kettle-jem-template-20261203-002 - Updated <code>CODE_OF_CONDUCT.md</code> and README<br>
+badges from Contributor Covenant 2.1 to Contributor Covenant 3.0.</li>
+  <li>kettle-jem-template-20261203-004 - Development Gemfiles now pass<br>
+<code>relative_paths: true</code> to <code>nomono</code> (<code>&gt;= 1.1.20</code>) so sibling <code>Gemfile.lock</code><br>
+PATH remotes stay relative and checkout-independent.</li>
+  <li>kettle-jem-template-20261203-006 - Trimmed generated <code>AGENTS.md</code> to ~4k<br>
+characters by removing duplicate sections, a hardcoded local path, and<br>
+IDE-specific tool names.</li>
+  <li>
+    <p>kettle-jem-template-20261203-007 - Split non-Linux CI lanes (macOS and<br>
+Windows) out of <code>.github/workflows/current.yml</code> into <code>.github/workflows/platforms.yml</code><br>
+(with <code>fail-fast: false</code> and <code>Jitujoshi71/soft-fail</code>) so macOS runner starvation does not turn the Current MRI badge red.</p>
+  </li>
+  <li>
+    <p>kettle-jem-template-20261204-001 - Documented the <code>autoload</code> library-loading<br>
+convention and the <code>kettle-jem</code>-managed <code>version.rb</code> <code>require_relative</code> exception in <code>AGENTS.md</code>.</p>
+  </li>
+  <li>kettle-jem-template-20261204-002 - Gated the <code>AGENTS.md</code> <code>autoload</code> loading<br>
+guidance on Ruby <code>&gt;= 3.2</code> (and single-threaded CLIs), recommending eager <code>require_relative</code> (<code>require</code> on <code>&lt; 1.9.2</code>) for multi-threaded <code>&lt; 3.2</code> or TruffleRuby libraries.</li>
+</ul>
+
+<h3 id="removed-1">Removed</h3>
+
+<ul>
+  <li>kettle-jem-template-20261203-005 - Removed retired Tidelift funding links<br>
+and badges; <code>SECURITY.md</code> now directs vulnerability reports to GitHub Private<br>
+Vulnerability Reporting.</li>
+</ul>
+
+<h3 id="fixed-1">Fixed</h3>
+
+<ul>
+  <li>kettle-jem-template-20261204-003 - Replaced safe navigation (<code>spec&amp;.version</code>) in <code>gemfiles/modular/style_local.gemfile</code> with Ruby 2.0-compatible guard clauses so RuboCop-LTS no longer reports <code>Lint/Syntax</code> errors on projects targeting Ruby &lt; 2.3.</li>
+</ul>
+
 <h2 id="1019---2026-11-15">
 <a href="https://github.com/galtzo-floss/rspec-stubbed_env/compare/v1.0.18...v1.0.19">1.0.19</a> - 2026-11-15</h2>
 
@@ -95,7 +154,7 @@ Please file a bug if you notice a violation of semantic versioning.</p>
   <li>75.00% documented</li>
 </ul>
 
-<h3 id="changed-1">Changed</h3>
+<h3 id="changed-2">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 19 project files:
@@ -125,7 +184,7 @@ Please file a bug if you notice a violation of semantic versioning.</p>
   <li>75.00% documented</li>
 </ul>
 
-<h3 id="changed-2">Changed</h3>
+<h3 id="changed-3">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 27 project files:
@@ -156,7 +215,7 @@ Please file a bug if you notice a violation of semantic versioning.</p>
   <li>75.00% documented</li>
 </ul>
 
-<h3 id="changed-3">Changed</h3>
+<h3 id="changed-4">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 37 project files:
@@ -176,7 +235,7 @@ Please file a bug if you notice a violation of semantic versioning.</p>
   </li>
 </ul>
 
-<h3 id="fixed-1">Fixed</h3>
+<h3 id="fixed-2">Fixed</h3>
 
 <ul>
   <li>Re-stubbing the same ENV key across examples no longer raises “message expectation … has already been invoked and cannot be modified further”: ENV accessors are stubbed with one block-backed receive per accessor reading a mutation ledger, instead of per-key .with(key) expectations that collide after invocation (observed as a seed-dependent failure on kettle-dev’s jruby-9.2 CI lane)</li>
@@ -193,7 +252,7 @@ Please file a bug if you notice a violation of semantic versioning.</p>
   <li>100.00% documented</li>
 </ul>
 
-<h3 id="changed-4">Changed</h3>
+<h3 id="changed-5">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 19 project files:
@@ -232,7 +291,7 @@ dependency doesn’t support one or more of this project’s declared<br>
 engine support needs.</li>
 </ul>
 
-<h3 id="changed-5">Changed</h3>
+<h3 id="changed-6">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 21 project files:
@@ -261,7 +320,7 @@ engine support needs.</li>
   <li>100.00% documented</li>
 </ul>
 
-<h3 id="changed-6">Changed</h3>
+<h3 id="changed-7">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 18 project files:
@@ -289,7 +348,7 @@ engine support needs.</li>
   <li>100.00% documented</li>
 </ul>
 
-<h3 id="changed-7">Changed</h3>
+<h3 id="changed-8">Changed</h3>
 
 <ul>
   <li>
@@ -310,7 +369,7 @@ use ClickGems instead of BestGems.</p>
   </li>
 </ul>
 
-<h3 id="fixed-2">Fixed</h3>
+<h3 id="fixed-3">Fixed</h3>
 
 <ul>
   <li>kettle-jem-template-20260801-002 - Generated RSpec helpers now normalize<br>
@@ -341,7 +400,7 @@ preserving comments and trailing commas during template updates.</li>
 
 <h3 id="added-2">Added</h3>
 
-<h3 id="fixed-3">Fixed</h3>
+<h3 id="fixed-4">Fixed</h3>
 
 <ul>
   <li>kettle-jem-template-20260729-003 - Old-Ruby gems below the VersionGem runtime<br>
@@ -363,7 +422,7 @@ even when the gemspec is loaded from another working directory.</li>
   <li>100.00% documented</li>
 </ul>
 
-<h3 id="fixed-4">Fixed</h3>
+<h3 id="fixed-5">Fixed</h3>
 
 <ul>
   <li>kettle-jem-template-20260728-005 - VersionGem bootstrap now creates the<br>
@@ -382,7 +441,7 @@ specs.</li>
   <li>100.00% documented</li>
 </ul>
 
-<h3 id="fixed-5">Fixed</h3>
+<h3 id="fixed-6">Fixed</h3>
 
 <ul>
   <li>kettle-jem-template-20260728-004 - Generated dep-heads workflows now use the<br>
@@ -418,7 +477,7 @@ RSpec helpers provided by <code>kettle-test</code>.</p>
   </li>
 </ul>
 
-<h3 id="changed-8">Changed</h3>
+<h3 id="changed-9">Changed</h3>
 
 <ul>
   <li>kettle-jem-template-20260728-001 - Generated Ruby workflows now use clearer<br>
@@ -426,7 +485,7 @@ setup-ruby-flash planning and can prepare appraisal-only jobs without<br>
 installing the main Gemfile bundle.</li>
 </ul>
 
-<h3 id="fixed-6">Fixed</h3>
+<h3 id="fixed-7">Fixed</h3>
 
 <ul>
   <li>
@@ -455,7 +514,7 @@ before the test suite starts.</li>
   <li>80.00% documented</li>
 </ul>
 
-<h3 id="changed-9">Changed</h3>
+<h3 id="changed-10">Changed</h3>
 
 <ul>
   <li>kettle-jem-template-20260725-002 - Generated gemspec templates now include<br>
@@ -476,7 +535,7 @@ or incompatible with the project’s runtime Ruby floor.</li>
   <li>80.00% documented</li>
 </ul>
 
-<h3 id="changed-10">Changed</h3>
+<h3 id="changed-11">Changed</h3>
 
 <ul>
   <li>kettle-jem-template-20260716-002 - Generated gemspec manifests now ship fewer<br>
@@ -493,7 +552,7 @@ so release CI monitoring does not report intentionally skipped engine<br>
 workflows as failures.</li>
 </ul>
 
-<h3 id="fixed-7">Fixed</h3>
+<h3 id="fixed-8">Fixed</h3>
 
 <ul>
   <li>Added branch coverage for hash accessor stubbing edge cases so the suite meets<br>
@@ -511,7 +570,7 @@ its 100% branch coverage release threshold.</li>
   <li>80.00% documented</li>
 </ul>
 
-<h3 id="fixed-8">Fixed</h3>
+<h3 id="fixed-9">Fixed</h3>
 
 <ul>
   <li>
@@ -552,7 +611,7 @@ supplied by the modular <code>x_std_libs</code> gemfiles.</p>
 <code>Version</code> module, with backwards compatibility for deprecated <code>VERSION</code> constant</li>
 </ul>
 
-<h3 id="fixed-9">Fixed</h3>
+<h3 id="fixed-10">Fixed</h3>
 
 <ul>
   <li>Bad links in documentation</li>
@@ -577,7 +636,7 @@ supplied by the modular <code>x_std_libs</code> gemfiles.</p>
   <li>Discord notifications for CI, issues, pulls, etc</li>
 </ul>
 
-<h3 id="changed-11">Changed</h3>
+<h3 id="changed-12">Changed</h3>
 
 <ul>
   <li>Ownership transfer from pboling to galtzo-floss</li>
@@ -607,7 +666,7 @@ supplied by the modular <code>x_std_libs</code> gemfiles.</p>
   </li>
 </ul>
 
-<h3 id="changed-12">Changed</h3>
+<h3 id="changed-13">Changed</h3>
 
 <ul>
   <li>gemspec metadata</li>
@@ -673,7 +732,7 @@ supplied by the modular <code>x_std_libs</code> gemfiles.</p>
   <li>Releases now have checksums</li>
 </ul>
 
-<h3 id="changed-13">Changed</h3>
+<h3 id="changed-14">Changed</h3>
 
 <ul>
   <li>Required ruby version in gemspec &gt;= 1.8.7
@@ -686,7 +745,7 @@ supplied by the modular <code>x_std_libs</code> gemfiles.</p>
   <li>Moved from master to main default branch</li>
 </ul>
 
-<h3 id="fixed-10">Fixed</h3>
+<h3 id="fixed-11">Fixed</h3>
 
 <ul>
   <li>README Badges (CI status)</li>

@@ -22,6 +22,23 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [1.0.20] - 2026-12-05
+
+- TAG: [v1.0.20][1.0.20t]
+- COVERAGE: 100.00% -- 84/84 lines in 5 files
+- BRANCH COVERAGE: 100.00% -- 31/31 branches in 5 files
+- 75.00% documented
+
+### Changed
+
 - [kc] kettle-jem/template: updated 70 project files since the last release:
   - code and tests (3)
   - configuration (1)
@@ -48,8 +65,6 @@ Please file a bug if you notice a violation of semantic versioning.
 - kettle-jem-template-20261204-002 - Gated the `AGENTS.md` `autoload` loading
   guidance on Ruby `>= 3.2` (and single-threaded CLIs), recommending eager `require_relative` (`require` on `< 1.9.2`) for multi-threaded `< 3.2` or TruffleRuby libraries.
 
-### Deprecated
-
 ### Removed
 
 - kettle-jem-template-20261203-005 - Removed retired Tidelift funding links
@@ -59,8 +74,6 @@ Please file a bug if you notice a violation of semantic versioning.
 ### Fixed
 
 - kettle-jem-template-20261204-003 - Replaced safe navigation (`spec&.version`) in `gemfiles/modular/style_local.gemfile` with Ruby 2.0-compatible guard clauses so RuboCop-LTS no longer reports `Lint/Syntax` errors on projects targeting Ruby < 2.3.
-
-### Security
 
 ## [1.0.19] - 2026-11-15
 
@@ -480,7 +493,9 @@ Please file a bug if you notice a violation of semantic versioning.
 [@darhazer]: https://github.com/darhazer
 [@hosamaly]: https://github.com/hosamaly
 
-[Unreleased]: https://github.com/galtzo-floss/rspec-stubbed_env/compare/v1.0.19...HEAD
+[Unreleased]: https://github.com/galtzo-floss/rspec-stubbed_env/compare/v1.0.20...HEAD
+[1.0.20]: https://github.com/galtzo-floss/rspec-stubbed_env/compare/v1.0.19...v1.0.20
+[1.0.20t]: https://github.com/galtzo-floss/rspec-stubbed_env/releases/tag/v1.0.20
 [1.0.19]: https://github.com/galtzo-floss/rspec-stubbed_env/compare/v1.0.18...v1.0.19
 [1.0.19t]: https://github.com/galtzo-floss/rspec-stubbed_env/releases/tag/v1.0.19
 [1.0.18]: https://github.com/galtzo-floss/rspec-stubbed_env/compare/v1.0.17...v1.0.18
