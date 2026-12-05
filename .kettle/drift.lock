@@ -8,24 +8,6 @@
       ]
     }
   ],
-  "- [kc] kettle-jem/prepare: updated 19 project files:\n- dependencies (19)": [
-    {
-      "file": "CHANGELOG.md",
-      "lines": [
-        66,
-        128
-      ]
-    }
-  ],
-  "- code and tests (2)\n- dependencies (18)": [
-    {
-      "file": "CHANGELOG.md",
-      "lines": [
-        90,
-        176
-      ]
-    }
-  ],
   "- is opt-in, via a shared context, rather than global.\n- *does not* affect the real ENV at all.  It is a true stub.": [
     {
       "file": "README.md",
