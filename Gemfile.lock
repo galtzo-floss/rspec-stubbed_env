@@ -10,7 +10,7 @@ GIT
 PATH
   remote: .
   specs:
-    rspec-stubbed_env (1.0.20)
+    rspec-stubbed_env (1.0.21)
 
 GEM
   remote: https://gem.coop/
@@ -469,7 +469,7 @@ GEM
     ruby-progressbar (1.13.0)
     ruby_engine (2.0.3)
     ruby_version (1.0.3)
-    runtime_groups (0.1.6)
+    runtime_groups (0.1.7)
       version_gem (~> 1.1, >= 1.1.17)
     service_actor (3.9.4)
       zeitwerk (>= 1.0)
@@ -786,7 +786,7 @@ CHECKSUMS
   rspec-expectations (3.13.6) sha256=bf538ca6d367ff5b0d85a87fdb5c0c6038f2cd1308a0eeba07476caa02d22f35
   rspec-mocks (3.13.9) sha256=ea5c7ff3054a6098ca6039aacef80aec69d5a8a3ef80be8fc88337359b672a30
   rspec-pending_for (0.1.30) sha256=1a3ec0b46e2bd6ec8b223d6dd259e7657ab5e7fbc5e3edb69c2c8290344e5e32
-  rspec-stubbed_env (1.0.20)
+  rspec-stubbed_env (1.0.21)
   rspec-support (3.13.8) sha256=e4160030309b7e3e9d9863dfe720a35dfcc577162f5402cd68fc8c5258a0ffd6
   rspec_junit_formatter (0.8.0) sha256=2c505d4a79713d298bc8361532cc3eb3427d9279ffe3f8ceeeeeb72ffc279a20
   rubocop (1.91.0) sha256=9c82b7bf391c5d7e3798c5b9996e22a1fe3bd7468e351dfdeb96140c058296d0
@@ -813,7 +813,7 @@ CHECKSUMS
   ruby-progressbar (1.13.0) sha256=80fc9c47a9b640d6834e0dc7b3c94c9df37f08cb072b7761e4a71e22cff29b33
   ruby_engine (2.0.3) sha256=ca2ae7def8cfcdc2bfb6a186d36d5d59c8b403245dc0256c3802b767fa278aaa
   ruby_version (1.0.3) sha256=5930f9950746b7e6c973184398ee364ee7440b170fef7922b9f5cdf317f1ccb5
-  runtime_groups (0.1.6) sha256=ee58369ce09a0a6fd25ffcca57282a297208dc7c907cf4c576900be7996d710f
+  runtime_groups (0.1.7) sha256=3ee39b36fa0c560ad93ad608b3d422071e56f2aeaee58805df3acbd88f7b27df
   service_actor (3.9.4) sha256=e63b523630b9a7e62959b2a90113b08d2565b5de9c148557b281ef847c9539ce
   silent_stream (1.0.13) sha256=beed122ee712d968d9029b169a8e293df149a5fba8b7ea39165b418b70063666
   simplecov (1.3.2) sha256=2a22ec1759f1b8db60881a2e038758956fc69ef93ed669be0bde0678de6d0e85
