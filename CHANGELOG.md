@@ -22,10 +22,6 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
-- [kc] kettle-jem/template: updated 21 project files since the last release:
-  - code and tests (1)
-  - workflows (20)
-
 ### Deprecated
 
 ### Removed
@@ -33,6 +29,19 @@ Please file a bug if you notice a violation of semantic versioning.
 ### Fixed
 
 ### Security
+
+## [1.0.21] - 2026-12-05
+
+- TAG: [v1.0.21][1.0.21t]
+- COVERAGE: 100.00% -- 84/84 lines in 5 files
+- BRANCH COVERAGE: 100.00% -- 31/31 branches in 5 files
+- 75.00% documented
+
+### Changed
+
+- [kc] kettle-jem/template: updated 21 project files since the last release:
+  - code and tests (1)
+  - workflows (20)
 
 ## [1.0.20] - 2026-12-05
 
@@ -497,7 +506,9 @@ Please file a bug if you notice a violation of semantic versioning.
 [@darhazer]: https://github.com/darhazer
 [@hosamaly]: https://github.com/hosamaly
 
-[Unreleased]: https://github.com/galtzo-floss/rspec-stubbed_env/compare/v1.0.20...HEAD
+[Unreleased]: https://github.com/galtzo-floss/rspec-stubbed_env/compare/v1.0.21...HEAD
+[1.0.21]: https://github.com/galtzo-floss/rspec-stubbed_env/compare/v1.0.20...v1.0.21
+[1.0.21t]: https://github.com/galtzo-floss/rspec-stubbed_env/releases/tag/v1.0.21
 [1.0.20]: https://github.com/galtzo-floss/rspec-stubbed_env/compare/v1.0.19...v1.0.20
 [1.0.20t]: https://github.com/galtzo-floss/rspec-stubbed_env/releases/tag/v1.0.20
 [1.0.19]: https://github.com/galtzo-floss/rspec-stubbed_env/compare/v1.0.18...v1.0.19
