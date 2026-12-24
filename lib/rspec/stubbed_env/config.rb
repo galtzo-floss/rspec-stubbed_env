@@ -1,5 +1,10 @@
 # frozen_string_literal: true
 
+# RSpec.shared_context is defined by rspec-core; require it explicitly because
+# minimal bundles (e.g. the Duel perf harness) load this file without the
+# .rspec / spec_helper chain having loaded rspec-core first.
+require "rspec/core"
+
 #
 # ENV stubbing is opt-in, via a shared context, rather than global
 #

@@ -87,6 +87,8 @@ Please file a bug if you notice a violation of semantic versioning.
 - kettle-jem-template-20261222-001 - `.gitignore` now ignores `Gemfile.local.lock` unanchored at any depth so local-path Bundler lockfiles in standalone gems and monorepo subgems are not accidentally committed.
 - kettle-jem-template-20261223-001 - Ignore Combustion internal application test logs.
 
+- Fixed `require "rspec/stubbed_env"` failing with `undefined method "shared_context" for module RSpec` when rspec-core was not already loaded (e.g. minimal bundles such as the Duel perf harness); the shared-context config now requires rspec-core explicitly.
+
 ### Security
 
 ## [1.0.21] - 2026-12-05
