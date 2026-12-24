@@ -1,18 +1,31 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
     <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
 <title>
   File: AGENTS
   
     &mdash; Documentation by YARD 0.9.44
   
 </title>
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem("theme");
+      if (t === "light" || t === "dark") {
+        document.documentElement.setAttribute("data-theme", t);
+      }
+    } catch (e) {}
+  })();
+</script>
 
   <link rel="stylesheet" href="css/style.css" type="text/css">
 
   <link rel="stylesheet" href="css/common.css" type="text/css">
+
+  <link rel="stylesheet" href="css/yard_galtzo.css" type="text/css">
 
 <script type="text/javascript">
   pathId = "AGENTS";
@@ -24,26 +37,88 @@
 
   <script type="text/javascript" charset="utf-8" src="js/app.js"></script>
 
+  <script type="text/javascript" charset="utf-8" src="js/yard_galtzo.js"></script>
+
 
   </head>
-  <body>
+  <body class="yard-galtzo-page">
     <div id="main_progress" aria-hidden="true"></div>
 
-    <div class="nav_wrap">
-      <iframe id="nav" src="file_list.html?1"></iframe>
-      <div id="resizer"></div>
-    </div>
+    <header class="yard-galtzo-header" role="banner">
+  <div class="yard-galtzo-header-bar">
+    <a class="yard-galtzo-wordmark" href="https://galtzo.com">
+      <span class="yard-galtzo-wordmark-mark" aria-hidden="true">G</span>
+      <span>Galtzo FLOSS</span>
+    </a>
 
-    <div id="main" tabindex="-1">
-      <div id="header">
-        <div id="menu">
+    <button type="button" class="yard-galtzo-menu-toggle" aria-expanded="false" aria-controls="yard-galtzo-menu" aria-label="Menu">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path class="yard-galtzo-icon-open" d="M4 7h16M4 12h16M4 17h16"/><path class="yard-galtzo-icon-close" d="M6 6l12 12M18 6L6 18"/></g></svg>
+    </button>
+
+    <div class="yard-galtzo-menu" id="yard-galtzo-menu">
+      <nav class="yard-galtzo-nav" aria-label="Galtzo navigation">
+        
+          <a
+            href="https://galtzo.com"
+            class=""
+            
+          >Galtzo</a>
+        
+          <a
+            href="index.html"
+            class="is-active"
+            aria-current="page"
+          >Docs</a>
+        
+          <a
+            href="https://github.com/galtzo-floss"
+            class=""
+            
+          >GitHub</a>
+        
+          <a
+            href="https://rubygems.org/profiles/pboling"
+            class=""
+            
+          >RubyGems</a>
+        
+          <a
+            href="https://discord.gg/3qme4XHNKN"
+            class=""
+            
+          >Discord</a>
+        
+      </nav>
+
+      <div class="yard-galtzo-theme-switch" role="group" aria-label="Color theme">
+        <button type="button" class="yard-galtzo-theme-btn is-active" data-galtzo-theme-choice="system" aria-pressed="true">System</button>
+        <button type="button" class="yard-galtzo-theme-btn" data-galtzo-theme-choice="light" aria-pressed="false">Light</button>
+        <button type="button" class="yard-galtzo-theme-btn" data-galtzo-theme-choice="dark" aria-pressed="false">Dark</button>
+      </div>
+    </div>
+  </div>
+
+  
+  
+</header>
+
+
+    <div class="yard-galtzo-workspace">
+      <div class="nav_wrap">
+        <iframe id="nav" title="Documentation navigation" src="file_list.html?1"></iframe>
+        <div id="resizer"></div>
+      </div>
+
+      <div id="main" tabindex="-1">
+        <div id="header">
+          <div id="menu">
   
     <a href="_index.html">Index</a> &raquo; 
     <span class="title">File: AGENTS</span>
   
 </div>
 
-        <div id="search">
+          <div id="search">
   
     <a class="full_list_link" id="class_list_link"
         href="class_list.html">
@@ -56,10 +131,10 @@
     </a>
   
 </div>
-        <div class="clear"></div>
-      </div>
+          <div class="clear"></div>
+        </div>
 
-      <div id="content"><div id='filecontents'><h1 id="agentsmd---development-guide">AGENTS.md - Development Guide</h1>
+        <div id="content"><div id='filecontents'><h1 id="agentsmd---development-guide">AGENTS.md - Development Guide</h1>
 
 <h2 id="project-overview">Project Overview</h2>
 
@@ -132,12 +207,18 @@ mise exec -C /path/to/project -- env K_JEM_TEMPLATING=true kettle-jem template -
     <pre class="code language-bash"><code class="language-bash">SKIP_GEM_SIGNING=true gem build *.gemspec &amp;&amp; gem install --force *.gem
 </code></pre>
   </li>
-  <li>Release: <code>bin/kettle-pre-release</code> then <code>bin/kettle-release</code> (see <code>CONTRIBUTING.md</code>).</li>
+  <li>Release: <code>bin/kettle-pre-release</code> then <code>bin/kettle-release</code> (see <code>CONTRIBUTING.md</code>). Only propose or cut a release when <code>CHANGELOG.md</code> has at least one entry under <code>## [Unreleased]</code>.</li>
 </ul>
 
 <h2 id="conventions--pitfalls">Conventions &amp; Pitfalls</h2>
 
 <ul>
+  <li>
+<strong>Changelog &amp; Releases:</strong> every user-facing change (behavior, public API, CLI, config, dependencies or supported platforms, observable bug fixes) <strong>MUST</strong> add an entry under <code>## [Unreleased]</code> in <code>CHANGELOG.md</code> in the same PR, using the appropriate Keep a Changelog section (<code>Added</code>, <code>Changed</code>, <code>Deprecated</code>, <code>Removed</code>, <code>Fixed</code>, <code>Security</code>). <strong>Always update <code>CHANGELOG.md</code> via <code>kettle-changelog</code></strong> (the only approved method — never hand-edit <code>CHANGELOG.md</code>):
+    <pre class="code language-bash"><code class="language-bash">mise exec -C /path/to/project -- bundle exec kettle-changelog --add-unreleased-entry --section Changed --entry &quot;Describe the user-facing change&quot;
+</code></pre>
+    <p>Purely internal changes (tests, CI, refactors with no observable effect) need no entry. Releases exist to ship user-facing changes: never propose or cut a release when <code>## [Unreleased]</code> is empty, and when an issue or PR calls for a release, ensure the matching <code>CHANGELOG.md</code> entry already exists or is added in the PR.</p>
+  </li>
   <li>
 <strong>Loading (<code>autoload</code> vs <code>require</code> / <code>version.rb</code>):</strong> for gems with <code>required_ruby_version &gt;= 3.2</code> (and single-threaded CLIs), prefer <code>autoload</code> with <code>$LOAD_PATH</code>-relative strings (not <code>__dir__</code>) for internal classes and modules; never mix <code>require_relative</code> with <code>autoload</code> for library code (CRuby Bug #15599). For multi-threaded library gems supporting Ruby <code>&lt; 3.2</code> (especially <code>&lt; 2.0</code>, where <code>autoload</code> was not thread-safe) or TruffleRuby (<code>truffleruby#2431</code>), use eager <code>require_relative</code> (<code>require</code> on Ruby <code>&lt; 1.9.2</code>) instead of <code>autoload</code>. In all cases, keep <code>kettle-jem</code>’s template-managed <code>version.rb</code> / <code>version_gem.rb</code> loading (<code>require_relative "&lt;gem&gt;/version"</code>) as generated.</li>
   <li>
@@ -151,12 +232,13 @@ mise exec -C /path/to/project -- env K_JEM_TEMPLATING=true kettle-jem template -
 </ul>
 </div></div>
 
-      <div id="footer">
+        <div id="footer">
   Generated on Sat Jun 27 03:30:16 2026 by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
   0.9.44 (ruby-4.0.5).
 </div>
 
+      </div>
     </div>
   </body>
 </html>
